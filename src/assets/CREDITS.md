@@ -1,0 +1,2 @@
+- `food/`: from Microsoft Fluent Emoji (MIT licence), via `@lobehub/fluent-emoji-3d`. `skewer.png` and `jamun.png` were drawn for this project.
+- `icons/`: from Ionicons (MIT licence).
